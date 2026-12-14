@@ -1,4 +1,8 @@
-# Gazebo exploration
+# Gazebo Minimal Sensing Exploration
+
+This repository is part of the academic work *Exploring Unstructured Environments using Minimal Sensing on Cooperative Nano-Drones [IEEE RA-L 2024]*.
+Main repository at [pariaspe/minimal_sensing_exploration](https://github.com/pariaspe/minimal_sensing_exploration). The work is released under BSD 3-Clause License.
+
 
 ## Setup using Docker
 
@@ -50,3 +54,20 @@ python explore.py
 
 ## Known issues
 - Sometimes Gazebo process is not killed properly. In that case, run `killall gzserver` and `killall gzclient` manually.
+
+## Citation
+If you use this code in your academic work, please consider citing:
+
+```latex
+@article{arias2024exploring,
+  title={Exploring Unstructured Environments using Minimal Sensing on Cooperative Nano-Drones},
+  author={Arias-Perez, Pedro and Gautam, Alvika and Fernandez-Cortizas, Miguel and Perez-Saura, David and Saripalli, Srikanth and Campoy, Pascual},
+  journal={IEEE Robotics and Automation Letters},
+  volume={9},
+  number={12},
+  pages={11202-11209},
+  year={2024},
+  publisher={IEEE},
+  doi={10.1109/LRA.2024.3486212}
+}
+```
