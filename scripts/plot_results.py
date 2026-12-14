@@ -759,6 +759,24 @@ def print_extended_stats_low_env():
         print("\n")
 
 
+def comparison_small_plot():
+    """ Plot experiments in low density world"""
+    low_experiments = [
+        Experiment("1 drone", ONE_SMALL),
+        Experiment("2 drones", TWO_SMALL),
+        Experiment("3 drones", THREE_SMALL),
+        Experiment("5 drones", FIVE_SMALL),
+    ]
+
+    fig = None
+    for exp in low_experiments:
+        fig = exp.plot_mean_area(fig)
+
+        # exp.plot_stats(value)
+        exp.print_stats()
+    plt.show()
+
+
 if __name__ == "__main__":
     import os
     if not os.path.exists("rosbags"):

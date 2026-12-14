@@ -1,0 +1,70 @@
+{
+    "world_name": "small",
+    "drones": [
+        {
+            "model_type": "quadrotor_base",
+            "model_name": "drone0",
+            "xyz": [1.56, -9.78, 0],
+            "rpy": [0, 0, 0.79],
+            "payload": [
+                {
+                    "model_type": "multi_ranger",
+                    "model_name": "lidar",
+                    "xyz": [0, 0, 0]
+                }
+            ]
+        },
+        {
+            "model_type": "quadrotor_base",
+            "model_name": "drone1",
+            "xyz": [-4.1, 0.34, 0],
+            "rpy": [0, 0, 0.79],
+            "payload": [
+                {
+                    "model_type": "multi_ranger",
+                    "model_name": "lidar",
+                    "xyz": [0, 0, 0]
+                }
+            ]
+        },
+        {
+            "model_type": "quadrotor_base",
+            "model_name": "drone2",
+            "xyz": [-3.78, -9.57, 0],
+            "rpy": [0, 0, 0.79],
+            "payload": [
+                {
+                    "model_type": "multi_ranger",
+                    "model_name": "lidar",
+                    "xyz": [0, 0, 0]
+                }
+            ]
+        },
+        {
+            "model_type": "quadrotor_base",
+            "model_name": "drone3",
+            "xyz": [2.1, 5.2, 0],
+            "rpy": [0, 0, 0.79],
+            "payload": [
+                {
+                    "model_type": "multi_ranger",
+                    "model_name": "lidar",
+                    "xyz": [0, 0, 0]
+                }
+            ]
+        },
+        {
+            "model_type": "quadrotor_base",
+            "model_name": "drone4",
+            "xyz": [-3.78, 7.57, 0],
+            "rpy": [0, 0, 0.79],
+            "payload": [
+                {
+                    "model_type": "multi_ranger",
+                    "model_name": "lidar",
+                    "xyz": [0, 0, 0]
+                }
+            ]
+        }
+    ]
+}
