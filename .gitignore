@@ -2,3 +2,5 @@ rosbags/*
 assets/worlds/world*
 *.log
 */__pycache__/
+
+.vscode/

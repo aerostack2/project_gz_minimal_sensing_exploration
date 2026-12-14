@@ -1,5 +1,24 @@
 # Gazebo exploration
 
+## Setup using Docker
+
+Go to the root folder of the repository and run:
+
+```bash
+xhost + # this will enable rviz2/gazebo visualization
+docker compose up -d # use the -d for keep the container alive in background
+```
+
+With this there is a running instance of the container with this project mounted in ```/gz_exploration```.
+Now you can run as much terminals as you need by running: 
+
+```bash
+docker exec -it aerostack2_gz_exploration /bin/bash
+```
+
+> For stopping the container run ```xhost - ; docker compose down ``` command on the repo root folder. This will also remove the access to the XServer from the container.
+
+
 ## How to launch
 ```bash
 ./launch_as2.bash

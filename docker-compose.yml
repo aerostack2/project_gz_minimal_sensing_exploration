@@ -1,0 +1,18 @@
+services:
+  aerostack2:
+    image: as2:gz_exploration
+    build:
+      dockerfile: Dockerfile
+    container_name: aerostack2_gz_exploration
+    environment:
+      DISPLAY: $DISPLAY
+      ROS_LOCALHOST_ONLY: 1
+    privileged: true
+    volumes:
+      # X11
+      - ~/.Xauthority:/root/.Xauthority
+      # 
+      - /dev/:/dev
+      - .:/gz_exploration:rw
+    network_mode: "host"
+    command: tail -f /dev/null
